@@ -24,7 +24,7 @@ My academic activities combine independent research, applied economic projects, 
 
 Research on empirical finance, statistical arbitrage, and quantitative trading strategies. My work explores statistical and econometric approaches to financial markets, including pairs trading, dependence structures, and, more recently, nonparametric cointegration methods.
 
-### Electoral Poll Aggregation – DataVoto_BR
+### Electoral Poll Aggregation - DataVoto_BR
 
 A research project focused on electoral poll aggregation, polling accuracy, and electoral uncertainty in Brazil. It applies nonparametric regression and computational methods to analyze voting intention polls and election forecasts.
 
