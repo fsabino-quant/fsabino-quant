@@ -36,7 +36,7 @@ The project combines statistical research, computational applications, and publi
 
 A research project conceived and supervised by me, with undergraduate student participation, investigating the temporal relationship between electoral information, prediction markets, and financial market dynamics in Brazilian presidential elections (2018–2026).
 
-### MEFA – Monitor of Extended Fiscal Expansion
+### MEFA - Monitor of Extended Fiscal Expansion
 
 An applied economics project focused on monitoring and analyzing broader measures of fiscal expansion, combining economic indicators, data analysis, and quantitative methods.
 
