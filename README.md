@@ -1,37 +1,54 @@
 
-
 # Fernando A. B. Sabino da Silva
 
 **Associate Professor of Economics | Federal University of Rio Grande do Sul (UFRGS), Brazil**
 
-My academic work lies at the intersection of Economics, Statistics and Econometrics, and Data Science. I apply quantitative and computational methods to economic and financial problems, with a particular focus on Empirical Finance, applied econometrics, and the analysis of economic and electoral information.
+My academic work lies at the intersection of Economics, Statistics and Econometrics, and Data Science. I apply quantitative and computational methods to economic and financial problems, with research interests in Applied Economics, Empirical Finance, financial markets, fiscal analysis, and electoral information.
+
+My academic activities combine independent research, applied economic projects, and the supervision of undergraduate students, integrating economic analysis, statistical methods, and computational tools.
 
 ## Research Areas
 
 - Applied and Empirical Economics
 - Empirical Finance and Financial Econometrics
+- Quantitative Trading Strategies
 - Nonparametric Statistical Methods
 - Time Series and Applied Econometrics
 - Electoral Studies and Prediction Markets
+- Fiscal Analysis and Economic Indicators
 - Data Science and Computational Economics
 
-## Research and Applied Projects
+## Ongoing Research and Applied Projects
 
-### Electoral Poll Aggregation
-Application of nonparametric regression and statistical methods to aggregate electoral polls, evaluate polling accuracy, and quantify electoral uncertainty.
+### Empirical Finance and Quantitative Trading Strategies
+
+Research on empirical finance, statistical arbitrage, and quantitative trading strategies. My work explores statistical and econometric approaches to financial markets, including pairs trading, dependence structures, and, more recently, nonparametric cointegration methods.
+
+### Electoral Poll Aggregation – DataVoto_BR
+
+A research project conceived and developed by me, applying nonparametric regression and computational methods to electoral poll aggregation, polling accuracy, and electoral uncertainty in Brazil.
+
+The project combines statistical research, computational applications, and public communication of electoral information.
+
+[DataVoto_BR on Instagram](https://www.instagram.com/datavoto_br/)
 
 ### Prediction Markets and Financial Markets
-Research on the temporal relationship between electoral information, prediction markets, and financial market dynamics, including Brazilian presidential elections.
 
-### Empirical Finance: Pairs Trading Based on Mixed Copulas
-Research applying copula models and quantitative strategies to S&P 500 stocks, analyzing statistical and economic performance across different market conditions.
+Research project conceived and supervised by me, with undergraduate student participation, investigating the temporal relationship between electoral information, prediction markets, and financial market dynamics in Brazilian presidential elections (2018–2026).
 
-### Economics, Statistics, and Decision-Making
-An upcoming science communication project exploring probability, expected utility, risk aversion, and decision-making in lotteries, using Brazil's Mega-Sena as an applied context.
+### MEFA – Monitor of Extended Fiscal Expansion
+
+An applied economics project focused on monitoring and analyzing broader measures of fiscal expansion, combining economic indicators, data analysis, and quantitative methods.
 
 ## Selected Publication
 
 da Silva, F. A. B. S., Ziegelmann, F. A., & Caldeira, J. F. (2023). [**A Pairs Trading Strategy Based on Mixed Copulas**](https://www.sciencedirect.com/science/article/abs/pii/S1062976922001223). *The Quarterly Review of Economics and Finance*, 87, 16–34.
+
+## Science Communication and Public Engagement
+
+### Economics, Statistics, and Decision-Making
+
+An initiative connecting Economics and Statistics to everyday decision-making. Using Brazil's Mega-Sena lottery as an applied context, it explores probability, expected utility, risk aversion, and decision-making under uncertainty.
 
 ## Academic Affiliation
 
@@ -41,4 +58,5 @@ Federal University of Rio Grande do Sul (UFRGS), Brazil
 Deputy Coordinator, Center for Data and Computational Science in Economics and Finance (e-CompFin)
 
 [UFRGS](https://www.ufrgs.br/) | [FCE](https://www.ufrgs.br/fce/) | [e-CompFin](https://www.ufrgs.br/ecompfin/) | [Lattes CV](https://busca-cv-lattes.cnpq.br/curriculo/7000902098710207)
+
 
