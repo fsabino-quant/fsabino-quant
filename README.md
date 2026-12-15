@@ -26,7 +26,7 @@ Research on empirical finance, statistical arbitrage, and quantitative trading s
 
 ### Electoral Poll Aggregation – DataVoto_BR
 
-A research project conceived and developed by me, applying nonparametric regression and computational methods to electoral poll aggregation, polling accuracy, and electoral uncertainty in Brazil.
+A research project focused on electoral poll aggregation, polling accuracy, and electoral uncertainty in Brazil. It applies nonparametric regression and computational methods to analyze voting intention polls and election forecasts.
 
 The project combines statistical research, computational applications, and public communication of electoral information.
 
@@ -34,7 +34,7 @@ The project combines statistical research, computational applications, and publi
 
 ### Prediction Markets and Financial Markets
 
-Research project conceived and supervised by me, with undergraduate student participation, investigating the temporal relationship between electoral information, prediction markets, and financial market dynamics in Brazilian presidential elections (2018–2026).
+A research project conceived and supervised by me, with undergraduate student participation, investigating the temporal relationship between electoral information, prediction markets, and financial market dynamics in Brazilian presidential elections (2018–2026).
 
 ### MEFA – Monitor of Extended Fiscal Expansion
 
@@ -44,11 +44,13 @@ An applied economics project focused on monitoring and analyzing broader measure
 
 da Silva, F. A. B. S., Ziegelmann, F. A., & Caldeira, J. F. (2023). [**A Pairs Trading Strategy Based on Mixed Copulas**](https://www.sciencedirect.com/science/article/abs/pii/S1062976922001223). *The Quarterly Review of Economics and Finance*, 87, 16–34.
 
-## Science Communication and Public Engagement
+## Applied Economics, Economic Analysis, and Public Engagement
+
+My activities include applied economic analysis, contributions to economic debate and the communication of economic issues to academic and broader audiences. They cover topics in applied microeconomics, economic conditions, fiscal developments, and the public understanding of economic and statistical concepts.
 
 ### Economics, Statistics, and Decision-Making
 
-An initiative connecting Economics and Statistics to everyday decision-making. Using Brazil's Mega-Sena lottery as an applied context, it explores probability, expected utility, risk aversion, and decision-making under uncertainty.
+Science communication initiatives connecting economic and statistical concepts to real-world decisions, including probability, expected utility, risk aversion, and decision-making under uncertainty. The Brazilian Mega-Sena lottery provides one context for exploring these topics.
 
 ## Academic Affiliation
 
@@ -58,5 +60,4 @@ Federal University of Rio Grande do Sul (UFRGS), Brazil
 Deputy Coordinator, Center for Data and Computational Science in Economics and Finance (e-CompFin)
 
 [UFRGS](https://www.ufrgs.br/) | [FCE](https://www.ufrgs.br/fce/) | [e-CompFin](https://www.ufrgs.br/ecompfin/) | [Lattes CV](https://busca-cv-lattes.cnpq.br/curriculo/7000902098710207)
-
 
